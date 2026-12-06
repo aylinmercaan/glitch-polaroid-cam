@@ -1,0 +1,15 @@
+# Sanal ortam
+.venv/
+venv/
+
+# Python önbelleği
+__pycache__/
+*.pyc
+
+# Çekilen fotoğraflar
+polaroidler/
+
+# Editör / sistem
+.vscode/
+.DS_Store
+Thumbs.db
